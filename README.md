@@ -2,7 +2,7 @@
 
 ### Azure DevOps Engineer | Cloud Automation | Infrastructure as Code | CI/CD
 
-DevOps Engineer with 4 years of professional experience in Azure cloud automation, CI/CD pipeline management, Infrastructure as Code (Terraform, ARM, Bicep), observability, and production support.
+DevOps Engineer with 4.5 years of professional experience in Azure cloud automation, CI/CD pipeline management, Infrastructure as Code (Terraform, ARM, Bicep), observability, and production support.
 
 Currently working at Bosch Mobility, developing the Virtualization Hub (vHub) platform and contributing to cloud infrastructure, DevOps automation, and platform engineering initiatives. Experienced in building scalable cloud solutions, automating operational workflows, and improving deployment reliability. Previously worked closely with Microsoft teams supporting the Renault-Nissan Alliance (RNA) on enterprise-scale cloud platforms.
 
